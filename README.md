@@ -41,3 +41,4 @@ v5.1.2 (1:50m countries), which is in the public domain.
 
 Suggestions on format, resolutions and boundary sources are welcome on
 [uber/h3#841](https://github.com/uber/h3/issues/841).
+
